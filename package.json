@@ -1,0 +1,24 @@
+{
+  "name": "typographix-blog",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "sass-dev":"sass --watch --source-map scss/main.scss:css/compiled_style.css",
+    "sass-prod":"sass --no-source-map --style=compressed scss/main.scss:css/compiled_style.css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huss2012/Typographics-Blog.git"
+  },
+  "author": "Hussain Al-shaer",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/huss2012/Typographics-Blog/issues"
+  },
+  "homepage": "https://github.com/huss2012/Typographics-Blog#readme",
+  "devDependencies": {
+    "sass": "^1.90.0"
+  }
+}
