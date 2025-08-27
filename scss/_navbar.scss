@@ -1,0 +1,56 @@
+/* Navigation bar style */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    margin-bottom: 100px;
+    height: 60px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--background);
+    color: var(--secondary-font-color);
+
+    .nav-left {
+        h1 {
+            font-size: 3rem;
+            transition: font-size 0.1s ease;
+        }
+    }
+
+    &.scrolled .nav-left h1 {
+        font-size: 1.5rem;
+    }
+
+    .nav-right{
+        display: flex;
+        align-items: center;
+
+        a {
+            margin-left: 25px;
+            color: var(--secondary-font-color);
+            text-decoration: none;
+
+            &:hover{
+                filter: brightness(1.1);
+            }
+        }
+    }
+}
+
+.theme-switcher {
+    display: flex;
+    align-items: center;
+    z-index: 100;
+    cursor: pointer;
+
+    .fas {
+        font-size: 30px;
+        margin-left: 20px;
+    }
+
+    &:hover {
+        transform: scale(1.1);
+    }
+}

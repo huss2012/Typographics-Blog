@@ -1,0 +1,30 @@
+/* Footer */
+footer {
+    @include flex-center;
+    flex-direction: column;
+    margin: 30px 0 10px 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--secondary-font-color);
+
+    small{
+        text-align: center;
+    }
+
+    .social-icons {
+        margin-top: 10px;
+
+        a {
+            color: var(--secondary-font-color);
+            margin: 0px 15px;
+            font-size: 1.5rem;
+            transition: color 0.3s ease, font-size 0.3s;
+
+            &:hover{
+                filter: brightness(0.9);
+                font-size: 1.6rem;
+            }
+        }
+
+    }
+}
